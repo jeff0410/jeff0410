@@ -1,5 +1,9 @@
 <h1 align="center">Hi there, I'm JEFF 👋</h1>
-<p align="center">Frontend Developer · <code>@jeff0410</code></p>
+
+<p align="center">
+  <em>화면 너머의 사용자를 생각하는 프론트엔드 개발자</em><br/>
+  <strong>Frontend Developer</strong> · <code>@jeff0410</code>
+</p>
 
 ---
 
@@ -7,23 +11,27 @@
 
 ### 🇰🇷 한국어
 
-안녕하세요 👋, 프론트엔드 개발자 **JEFF** 입니다.
-오픈소스 커뮤니티에서 `@jeff0410` 로 활동합니다.
-**Vue · React · TypeScript** 기반의 웹 애플리케이션을 주로 만들며,
-사용자에게 좋은 경험을 주는 UI를 고민합니다.
+안녕하세요 👋 화면 너머의 **사용자**를 먼저 생각하는 프론트엔드 개발자 **JEFF** 입니다.
+
+**Vue · React · TypeScript** 로 웹을 만들고, **디자인 시스템**과 **모노레포**처럼 팀 전체가 더 빠르고 일관되게 일할 수 있는 기반을 다지는 일을 좋아합니다. 필요할 땐 **NestJS** 로 백엔드까지 내려가서, 경계 없이 문제를 끝까지 파고듭니다.
+
+작은 디테일 하나가 좋은 경험을 만든다고 믿어요. 그래서 오늘도 어제보다 조금 더 나은 UI를 고민합니다. 🚀
 
 ### 🇺🇸 English
 
-Hello 👋, I'm **JEFF**, a frontend developer known as `@jeff0410`
-in open-source communities.
-I mainly build web applications with **Vue, React, and TypeScript**,
-and I care about crafting delightful user experiences.
+Hi 👋 I'm **JEFF**, a frontend developer who always thinks about the **person on the other side of the screen** first.
+
+I build for the web with **Vue, React, and TypeScript**, and I love shaping **design systems** and **monorepos** that help a whole team move faster and stay consistent. When it helps, I go all the way down to the backend with **NestJS** — I like following a problem from end to end.
+
+I believe the smallest details make the greatest experiences, so every day I try to make the UI just a little better than yesterday. 🚀
 
 ### 🇨🇳 中文
 
-你好 👋，我是前端开发者 **JEFF**，在开源社区中以 `@jeff0410` 活动。
-我主要使用 **Vue、React 和 TypeScript** 构建 Web 应用，
-并致力于打造出色的用户体验。
+你好 👋 我是 **JEFF**，一名始终**优先为屏幕另一端的用户**着想的前端开发者。
+
+我使用 **Vue、React 和 TypeScript** 构建 Web，也热衷于打造**设计系统**与 **Monorepo**，让整个团队更快、更一致地协作。必要时，我会用 **NestJS** 一路做到后端 —— 我喜欢把一个问题从头到尾解决。
+
+我相信最小的细节成就最好的体验，所以每天都想把 UI 做得比昨天更好一点。 🚀
 
 ---
 
@@ -40,7 +48,22 @@ and I care about crafting delightful user experiences.
 
 ---
 
+## What I care about 💛
+
+- 🎯 **사용자 경험** — 빠르고, 매끄럽고, 배려 있는 화면
+- 🧩 **일관성** — 디자인 시스템으로 흔들리지 않는 UI
+- ⚙️ **생산성** — 모노레포와 자동화로 팀이 본질에 집중하게
+- 🌱 **꾸준함** — 매일 조금씩, 어제보다 나은 코드
+
+---
+
 ## Contact 💬
 
 - 🐙 GitHub: [@jeff0410](https://github.com/jeff0410)
 - 📧 Email: kangjunne@naver.com
+
+---
+
+<p align="center">
+  <sub>들러주셔서 고마워요 — 함께 기분 좋은 것을 만들어요! ✨<br/>Thanks for stopping by. Let's build something delightful together!</sub>
+</p>
